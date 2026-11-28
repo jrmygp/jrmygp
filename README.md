@@ -1,32 +1,64 @@
-<h1 align="center">Hi 👋, I'm Jeremy Gerald Puglisi</h1>
-<h3 align="center">Full Stack Engineer at Sprint Asia | Software Engineer | Ex Mining Engineer | Great passion in engineering realms</h3>
+# Hey, I'm Jeremy 👋
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=jrmygp&label=Profile%20views&color=0e75b6&style=flat" alt="jrmygp" /> </p>
+Software Engineer specializing in full-stack development, with a strong focus on system architecture, scalable web applications, and fintech solutions.
 
-<p align="left"> <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://github-profile-trophy.vercel.app/?username=jrmygp" alt="jrmygp" /></a> </p>
+I enjoy building products from the ground up, solving complex engineering problems, and exploring how AI can improve the software development workflow.
 
-- 🔭 I’m currently working on **Reengineering Prezent**
+## About me
 
-- 🌱 I’m currently learning **Micro Front End**
+- Building marketplace solutions at Yapp Creators.
+- Experienced in developing fintech systems, payment integrations, and loyalty platforms.
+- Interested in frontend architecture, backend systems, and AI-assisted development.
+- Currently exploring Go, modern React frameworks, and automated development workflows.
 
-- 👨‍💻 All of my projects are available at [https://jeremy-portfolio-zeta.vercel.app/](https://jeremy-portfolio-zeta.vercel.app/)
+## Tech stack
 
-- 💬 Ask me about **React, Next, and front end development**
+**Frontend**
 
-- 📫 How to reach me **jeremy.puglisi17@gmail.com**
+![React](https://img.shields.io/badge/React-20232A?style=flat&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat&logo=next.js&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat&logo=typescript&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat&logo=tailwindcss&logoColor=white)
 
-- 📄 Know about my experiences [https://drive.google.com/file/d/1ePwmDmnT6-BhlxTx4zrBKGMmzRkfnovV/view?usp=sharing](https://drive.google.com/file/d/1ePwmDmnT6-BhlxTx4zrBKGMmzRkfnovV/view?usp=sharing)
+**Backend**
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/jeremy puglisi" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="jeremy puglisi" height="30" width="40" /></a>
-<a href="https://instagram.com/jrmygp" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="jrmygp" height="30" width="40" /></a>
-<a href="https://discord.gg/239732139535368213" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="239732139535368213" height="30" width="40" /></a>
-</p>
+![Go](https://img.shields.io/badge/Go-00ADD8?style=flat&logo=go&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://aws.amazon.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" alt="aws" width="40" height="40"/> </a> <a href="https://babeljs.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/babeljs/babeljs-icon.svg" alt="babel" width="40" height="40"/> </a> <a href="https://www.chartjs.org" target="_blank" rel="noreferrer"> <img src="https://www.chartjs.org/media/logo-title.svg" alt="chartjs" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.docker.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original-wordmark.svg" alt="docker" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://golang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="go" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://webpack.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/d00d0969292a6569d45b06d3f350f463a0107b0d/icons/webpack/webpack-original-wordmark.svg" alt="webpack" width="40" height="40"/> </a> </p>
+**Infrastructure & tools**
 
-<p><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=jrmygp&show_icons=true&locale=en&layout=compact" alt="jrmygp" /></p>
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat&logo=githubactions&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 
-<p>&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=jrmygp&show_icons=true&locale=en" alt="jrmygp" /></p>
+## Featured projects
+
+### Yapp Store
+
+A marketplace platform that enables creators to publish products, manage their storefronts, and monitor sales performance.
+
+- React.js, TanStack Start, and Go
+- Marketplace architecture and development
+- Payment gateway and shipping integrations
+- Automated PRD-to-code and testing workflows
+
+### Kimo Wallet
+
+A personal digital wallet project built to explore modern full-stack architecture and financial application development.
+
+- Next.js, TypeScript, and Go
+- Microservices and protobuf contracts
+- Mobile-first progressive web application
+
+## What I'm interested in
+
+- Building reliable and scalable fintech products
+- Designing intuitive frontend experiences
+- Improving developer productivity with AI tools
+- Exploring distributed systems and microservices
+
+---
+
+<sub>Always learning, always building.</sub>
